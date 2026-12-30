@@ -1,3 +1,13 @@
+<a name="2.2.2"></a>
+
+## [2.2.2](https://github.com/zosma180/jgloo/compare/2.2.1...2.2.2) (2026-12-30)
+
+### Fixes
+
+- Security update of December 2026.
+
+---
+
 <a name="2.2.1"></a>
 
 ## [2.2.1](https://github.com/zosma180/jgloo/compare/2.2.0...2.2.1) (2026-10-24)
